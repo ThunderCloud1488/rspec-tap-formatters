@@ -1,5 +1,4 @@
 TAP version 13
-pragma +strict
 # test: String {
   # group: #blank? {
     not ok 1 - returns false

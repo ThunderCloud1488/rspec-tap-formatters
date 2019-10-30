@@ -1,5 +1,4 @@
 TAP version 13
-pragma +strict
 ok 1 - String#present? when whitespaces only returns false
 not ok 2 - String#present? when nil returns false
 ok 3 - String#present? when whitespaces and other characters returns true
